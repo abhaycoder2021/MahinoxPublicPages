@@ -5,16 +5,15 @@ repository, separate from the VRProjectTree application repository.
 
 ## Publish with GitHub Pages
 
-1. Create a public repository named `mahinox-company-site` under the
-   `abhaycoder2021` GitHub account.
+1. The public repository is `abhaycoder2021/MahinoxPublicPages`.
 2. Upload the files in this folder to the repository root (`index.html`,
    `privacy-policy.html`, and this `README.md`).
 3. In the repository, open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**, select
    `main` and `/ (root)`, then save.
 5. Wait for the Pages deployment to finish. The expected URLs are:
-   - `https://abhaycoder2021.github.io/mahinox-company-site/`
-   - `https://abhaycoder2021.github.io/mahinox-company-site/privacy-policy.html`
+   - `https://abhaycoder2021.github.io/MahinoxPublicPages/`
+   - `https://abhaycoder2021.github.io/MahinoxPublicPages/privacy-policy.html`
 6. Open both URLs in a private/incognito browser window and confirm they load
    over HTTPS before entering them in Meta's submission form.
 
